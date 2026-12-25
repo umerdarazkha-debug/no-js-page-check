@@ -1,0 +1,16 @@
+page,type,what,detail
+http://127.0.0.1:8765/pricing.html,text,Plans,in script data
+http://127.0.0.1:8765/pricing.html,text,Solo,in script data
+http://127.0.0.1:8765/pricing.html,text,$12 a month,
+http://127.0.0.1:8765/pricing.html,text,One calendar and text reminders,in script data
+http://127.0.0.1:8765/pricing.html,text,Start with Solo,
+http://127.0.0.1:8765/pricing.html,text,Team,in script data
+http://127.0.0.1:8765/pricing.html,text,$29 a month,
+http://127.0.0.1:8765/pricing.html,text,Up to five calendars with deposits,in script data
+http://127.0.0.1:8765/pricing.html,text,Start with Team,
+http://127.0.0.1:8765/pricing.html,text,Every plan includes a free trial,in script data
+http://127.0.0.1:8765/pricing.html,link,http://127.0.0.1:8765/signup/solo,Start with Solo
+http://127.0.0.1:8765/pricing.html,link,http://127.0.0.1:8765/signup/team,Start with Team
+http://127.0.0.1:8765/pricing.html,price,$12,
+http://127.0.0.1:8765/pricing.html,price,$29,
+http://127.0.0.1:8765/pricing.html,title,source: Loading,browser: Tidebook pricing: Solo and Team plans

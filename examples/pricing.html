@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Loading</title>
+<link rel="canonical" href="https://example.com/pricing">
+</head>
+<body>
+<h1>Tidebook pricing</h1>
+<p>Tidebook is a made-up booking app for small salons.</p>
+<div id="plans"></div>
+<script id="data" type="application/json">{"plans":[{"name":"Solo","price":"$12","text":"One calendar and text reminders"},{"name":"Team","price":"$29","text":"Up to five calendars with deposits"}]}</script>
+<script>
+document.title = "Tidebook pricing: Solo and Team plans";
+const { plans } = JSON.parse(document.getElementById("data").textContent);
+document.getElementById("plans").innerHTML = "<h2>Plans</h2>" + plans.map(p =>
+  `<section><h3>${p.name}</h3><p>${p.price} a month</p><p>${p.text}</p><a href="/signup/${p.name.toLowerCase()}">Start with ${p.name}</a></section>`).join("") +
+  "<p>" + ["Every", "plan", "includes", "a", "free", "trial"].join(" ") + "</p>";
+</script>
+</body>
+</html>
